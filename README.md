@@ -1,5 +1,7 @@
 # Interpersonal Coherence NLP
 
+Fall 2026
+
 A project exploring interpersonal coherence in natural language conversations, including experiment scripts, visualization utilities, and rollout results across 100 conversations.
 
 ## Repository Structure
